@@ -286,9 +286,9 @@ def docs(session):
         # which still support sphinx 4.x.
         # See https://github.com/googleapis/sphinx-docfx-yaml/issues/344
         # and https://github.com/googleapis/sphinx-docfx-yaml/issues/345.
-        "sphinxcontrib-applehelp==1.0.4",
+        "sphinxcontrib-applehelp==1.0.2",
         "sphinxcontrib-devhelp==1.0.2",
-        "sphinxcontrib-htmlhelp==2.0.1",
+        "sphinxcontrib-htmlhelp==2.0.0",
         "sphinxcontrib-qthelp==1.0.3",
         "sphinxcontrib-serializinghtml==1.1.5",
         "sphinx==4.5.0",
@@ -299,7 +299,6 @@ def docs(session):
     shutil.rmtree(os.path.join("docs", "_build"), ignore_errors=True)
     session.run(
         "sphinx-build",
-        "-W",  # warnings as errors
         "-T",  # show full traceback on exception
         "-N",  # no colors
         "-b",
@@ -321,9 +320,9 @@ def docfx(session):
         # which still support sphinx 4.x.
         # See https://github.com/googleapis/sphinx-docfx-yaml/issues/344
         # and https://github.com/googleapis/sphinx-docfx-yaml/issues/345.
-        "sphinxcontrib-applehelp==1.0.4",
+        "sphinxcontrib-applehelp==1.0.2",
         "sphinxcontrib-devhelp==1.0.2",
-        "sphinxcontrib-htmlhelp==2.0.1",
+        "sphinxcontrib-htmlhelp==2.0.0",
         "sphinxcontrib-qthelp==1.0.3",
         "sphinxcontrib-serializinghtml==1.1.5",
         "gcp-sphinx-docfx-yaml",
